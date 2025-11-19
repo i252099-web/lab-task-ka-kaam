@@ -1,0 +1,30 @@
+body {
+    background-color: #d2d9e0;
+}
+header {
+    text-align: center;
+    padding: 15px;
+    border-bottom: 3px solid #222;
+    margin:20px
+}
+p, ul {
+    color: #444;
+    font-size: 16px;
+}
+h1 {
+    text-align: center;
+    color: #222;
+}
+p,ul {
+     font-family:Verdana;
+     font-size: 20px;
+}
+#buy-now {
+    background-color: #ff6600;
+    color: white;
+    padding: 12px 25px; 
+}
+#buy-now:hover{
+    background-color: aquamarine;
+}
+div{background-color:#ffffff}
